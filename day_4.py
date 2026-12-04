@@ -1,5 +1,3 @@
-from itertools import combinations
-
 def parse_input(file_name):
     with open(file_name, 'r') as input_file:
         barcodes = [line.rstrip('\n') for line in input_file]
